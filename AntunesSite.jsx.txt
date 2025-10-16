@@ -1,0 +1,197 @@
+import React from "react";
+
+export default function AntunesSite() {
+  return (
+    <div className="min-h-screen font-sans text-gray-800 bg-white">
+      {/* NAVBAR */}
+      <header className="shadow-md">
+        <div className="container mx-auto px-6 py-4 flex items-center justify-between">
+          <div className="flex items-center gap-4">
+            <div className="w-12 h-12 bg-orange-500 rounded-md flex items-center justify-center">
+              <span className="font-bold text-white text-lg">A</span>
+            </div>
+            <div>
+              <h1 className="text-lg font-extrabold">Antunes</h1>
+              <p className="text-xs">Automação de Sistemas Industriais</p>
+            </div>
+          </div>
+
+          <nav className="hidden md:flex gap-6 items-center">
+            <a href="#home" className="text-sm font-semibold hover:text-orange-600">Home</a>
+            <a href="#historia" className="text-sm font-semibold hover:text-orange-600">Nossa História</a>
+            <a href="#servicos" className="text-sm font-semibold hover:text-orange-600">O que Fazemos</a>
+            <a href="#clientes" className="text-sm font-semibold hover:text-orange-600">Clientes</a>
+            <a href="#contato" className="text-sm font-semibold hover:text-orange-600">Contato</a>
+          </nav>
+
+          <div className="md:hidden">
+            <button className="p-2 rounded bg-gray-100">☰</button>
+          </div>
+        </div>
+      </header>
+
+      {/* HERO */}
+      <section id="home" className="container mx-auto px-6 mt-8 grid grid-cols-1 md:grid-cols-2 gap-6 items-center">
+        <div className="order-2 md:order-1 bg-white">
+          <img src="https://images.unsplash.com/photo-1581090700227-1e37b190418e?auto=format&fit=crop&w=800&q=60"
+               alt="instalações" className="w-full rounded-md shadow-sm object-cover h-56 md:h-72" />
+
+          <div className="bg-white p-6 mt-6 shadow-lg rounded-md">
+            <div className="w-24 h-24 mx-auto mb-4 flex items-center justify-center rounded-md bg-yellow-300">
+              <span className="text-3xl font-extrabold text-white">A</span>
+            </div>
+            <h2 className="text-xl font-black text-center">AUTOMAÇÃO DE SISTEMAS INDUSTRIAIS</h2>
+            <p className="mt-4 text-sm text-center text-gray-600">
+              20 anos de energia, inovação e confiança para a indústria. Oferecemos soluções completas em engenharia elétrica e sistemas,
+              conectando tecnologia e produtividade.
+            </p>
+            <p className="mt-4 text-xs text-center italic">Eustaquio Antunes Ferreira</p>
+          </div>
+        </div>
+
+        <div className="order-1 md:order-2 bg-gradient-to-b from-orange-500 to-orange-300 text-white p-8 rounded-md shadow-lg">
+          <h3 className="text-3xl md:text-4xl font-extrabold leading-tight">
+            AUTOMAÇÃO<br />DE SISTEMAS<br />INDUSTRIAIS
+          </h3>
+
+          <div className="mt-6 text-sm leading-relaxed">
+            <p>
+              Soluções completas em engenharia elétrica industrial e automação, melhorando produtividade e segurança com conformidade técnica.
+            </p>
+
+            <ul className="mt-4 text-xs space-y-2">
+              <li>✔ Projetos elétricos, instrumentação e automação</li>
+              <li>✔ Redução do consumo de energia e otimização de custos</li>
+              <li>✔ Equipe técnica com ampla experiência em grandes projetos</li>
+            </ul>
+
+            <div className="mt-6 text-xs">
+              <strong>Segmentos:</strong>
+              <p className="mt-2">Cimento, mineração, siderurgia, química, petroquímica e alimentos.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* NOSSA HISTÓRIA */}
+      <section id="historia" className="container mx-auto px-6 mt-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
+          <div>
+            <h4 className="text-2xl font-extrabold text-orange-600">NOSSA HISTÓRIA</h4>
+            <p className="mt-4 text-gray-700">
+              Fundada em 2005, a ANTUNES AUTOMAÇÃO presta serviços de projetos industriais nas áreas de Elétrica, Instrumentação, Automação e Sistemas.
+            </p>
+
+            <ul className="list-disc list-inside mt-4 text-gray-700 space-y-2">
+              <li>Excelência para garantir segurança e eficiência em conformidade com normas técnicas.</li>
+              <li>Otimização de energia, redução de custos e flexibilidade para futuras expansões.</li>
+              <li>Corpo técnico com larga experiência em grandes projetos de automação industrial.</li>
+            </ul>
+          </div>
+
+          <div className="bg-orange-50 p-6 rounded-md shadow-sm">
+            <h5 className="font-bold text-lg text-orange-700">Segmentos de mercado</h5>
+            <p className="mt-3 text-gray-700">Cimento, mineração, siderurgia, química, petroquímica e alimentos.</p>
+            <p className="mt-6 text-sm text-orange-700 font-semibold">eustaquioasi@gmail.com</p>
+          </div>
+        </div>
+      </section>
+
+      {/* O QUE FAZEMOS */}
+      <section id="servicos" className="container mx-auto px-6 mt-12">
+        <div className="bg-white shadow rounded-md p-6">
+          <div className="md:flex md:gap-8">
+            <div className="md:w-1/2">
+              <h4 className="text-2xl font-extrabold text-orange-600">O QUE FAZEMOS</h4>
+              <p className="mt-4 text-gray-700">Nossas soluções envolvem:</p>
+
+              <ul className="list-disc list-inside mt-4 text-gray-700 space-y-2">
+                <li>Projetos</li>
+                <li>Fiscalização de montagem</li>
+                <li>Comissionamento</li>
+              </ul>
+
+              <p className="mt-4 text-gray-700">
+                Atuamos em Elétrica, Instrumentação, Automação e Sistemas de Prevenção e Combate a Incêndio (AVCB).
+              </p>
+            </div>
+
+            <div className="md:w-1/2 mt-6 md:mt-0">
+              <h5 className="font-bold text-orange-700">Principais aplicações</h5>
+
+              <ul className="list-disc list-inside mt-4 text-gray-700 space-y-1 text-sm">
+                <li>Subestações</li>
+                <li>Fornos Elétricos</li>
+                <li>Laminações</li>
+                <li>Torres de secagem</li>
+                <li>Silos e prensas de rolos</li>
+                <li>Ensacadeiras e paletizadoras</li>
+                <li>Transportadores e moinhos</li>
+                <li>Bancadas de teste para motores de avião</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* CLIENTES */}
+      <section id="clientes" className="container mx-auto px-6 mt-12">
+        <h4 className="text-2xl font-extrabold text-orange-600">PRINCIPAIS CLIENTES</h4>
+        <p className="mt-3 text-gray-600">
+          Há 20 anos impulsionando as indústrias, lado a lado com empresas que movem a economia.
+        </p>
+
+        <div className="mt-6 grid grid-cols-2 md:grid-cols-6 gap-6 items-center">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Bunge_logo.svg" alt="Bunge" className="max-h-12 mx-auto" />
+          <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Unilever.svg" alt="Unilever" className="max-h-12 mx-auto" />
+          <img src="https://upload.wikimedia.org/wikipedia/commons/0/0c/Thyssenkrupp_AG_Logo_2015.svg" alt="ThyssenKrupp" className="max-h-12 mx-auto" />
+          <img src="https://upload.wikimedia.org/wikipedia/commons/6/6d/KHD_Humboldt_Wedag_Logo.svg" alt="KHD" className="max-h-12 mx-auto" />
+          <img src="https://upload.wikimedia.org/wikipedia/commons/d/d1/Olam_logo.svg" alt="OFI" className="max-h-12 mx-auto" />
+          <img src="https://upload.wikimedia.org/wikipedia/commons/b/b9/Moffatt_logo.svg" alt="Moffatt" className="max-h-12 mx-auto" />
+        </div>
+      </section>
+
+      {/* CONTATO */}
+      <section id="contato" className="container mx-auto px-6 mt-12 mb-20">
+        <div className="bg-orange-500 text-white rounded-md p-6 shadow-lg grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div className="md:col-span-2">
+            <h4 className="text-2xl font-extrabold">CONTATO</h4>
+            <p className="mt-3 text-sm leading-relaxed">
+              Eng. Responsável: Eustaquio Antunes Ferreira<br />
+              ANTUNES AUTOMAÇÃO DE SISTEMAS INDUSTRIAIS LTDA<br />
+              Rua Ônix 30, Bairro Lagoa Mansões - Lagoa Santa, MG<br />
+              CEP: 33236-752 - Tel: (31) 9 8260-7665<br />
+              <a href="mailto:eustaquioasi@gmail.com" className="underline font-semibold text-white">
+                eustaquioasi@gmail.com
+              </a>
+            </p>
+
+            <form className="mt-6 grid grid-cols-1 md:grid-cols-2 gap-4">
+              <input type="text" placeholder="Nome" className="p-3 rounded text-gray-800" />
+              <input type="email" placeholder="E-mail" className="p-3 rounded text-gray-800" />
+              <input type="text" placeholder="Assunto" className="p-3 rounded text-gray-800 md:col-span-2" />
+              <textarea placeholder="Mensagem" className="p-3 rounded text-gray-800 md:col-span-2 h-24" />
+              <button type="submit" className="md:col-span-2 bg-white text-orange-600 font-bold py-3 rounded hover:bg-orange-100">
+                Enviar mensagem
+              </button>
+            </form>
+          </div>
+
+          <div className="hidden md:flex flex-col items-center justify-center">
+            <img src="https://images.unsplash.com/photo-1581092795360-fd1ca04f0952?auto=format&fit=crop&w=400&q=60"
+                 alt="contato" className="w-48 h-48 object-cover rounded-md shadow" />
+            <p className="mt-4 text-sm">Atendimento técnico e comercial</p>
+          </div>
+        </div>
+      </section>
+
+      <footer className="bg-gray-900 text-gray-300 py-6">
+        <div className="container mx-auto px-6 text-center">
+          <p className="text-sm">
+            © {new Date().getFullYear()} Antunes Automação de Sistemas Industriais. Todos os direitos reservados.
+          </p>
+        </div>
+      </footer>
+    </div>
+  );
+}
